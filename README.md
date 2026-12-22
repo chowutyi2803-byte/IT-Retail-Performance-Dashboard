@@ -6,7 +6,7 @@ This project analyses the performance of an IT retail business using historical 
 
 An interactive Power BI dashboard was developed with three analytical areas: Business Performance Overview, Store Performance and Product Insights. The dashboard brings key business measures and findings together to support decisions about purchasing, pricing, promotions and store-level performance.
 
-**Operational context:** The 2021 results reflect the permanent closure of Eastern-2 from February 2021 and the temporary closure of Eastern-3 from February to March 2021, amid the challenges of the coup situation across the country.
+**Operational context:** Following the February 2021 military coup in Myanmar, widespread instability and transportation disruptions severely affected business operations. Eastern initially operated only Eastern-1 with a reduced team to manage orders and deliveries, while Eastern-2 and Eastern-3 were temporarily closed. Eastern-3 reopened after approximately two months as transportation improved, but Eastern-2 remained permanently closed due to weaker performance and the need to reduce operating and staffing costs.
 
 ## Business Problem
 
