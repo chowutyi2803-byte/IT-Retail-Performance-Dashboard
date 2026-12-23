@@ -6,12 +6,11 @@ This project analyses the performance of an IT retail business using historical 
 
 An interactive Power BI dashboard was developed with three analytical areas: Business Performance Overview, Store Performance and Product Insights. The dashboard brings key business measures and findings together to support decisions about purchasing, pricing, promotions and store-level performance.
 
-**Operational context:** Following the February 2021 military coup in Myanmar, widespread instability and transportation disruptions severely affected business operations. Eastern initially operated only Eastern-1 with a reduced team to manage orders and deliveries, while Eastern-2 and Eastern-3 were temporarily closed. Eastern-3 reopened after approximately two months as transportation improved, but Eastern-2 remained permanently closed due to weaker performance and the need to reduce operating and staffing costs.
+**Operational context:** Following the February 2021 military coup in Myanmar, widespread instability and transportation disruptions severely affected business operations. Eastern initially operated only Eastern-1 with a reduced team to manage orders and deliveries, while Eastern-2 and Eastern-3 were temporarily closed. Eastern-3 reopened after approximately two months as transportation improved, but Eastern-2 remained permanently closed due to weaker sales performance and the need to reduce operating and staffing costs.
 
 ## Business Problem
 
 The retail business operates on thin margins. High purchase costs, restocking decisions, customer discounts and pricing choices can quickly reduce profitability.
-
 Management needed a clear, data-driven view of business performance across 2020 and 2021. This was particularly important after the store closures changed the business's operating footprint. The analysis was designed to help management understand the main drivers of revenue and profit, identify areas of sales loss exposure, and make better-informed purchasing, pricing and promotional decisions.
 
 ## Business Objectives
