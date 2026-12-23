@@ -88,7 +88,7 @@ The analysis followed these main steps:
 - Despite lower sales in 2021 following the Eastern-2 and Eastern-3 closures, net profit margin improved from **7.29% in 2020 to 8.53% in 2021**.
 - Sales were strongest during **November–January**, with January recording **$689.85K** and December **$627.86K**. February–April were weaker, with April the lowest month at **$207.96K**.
 - The February–March 2021 sales decline was further affected by store closures.
-- Monthly purchase costs accounted for approximately **91%–97% of gross sales**, putting pressure on profit margins, particularly during slower sales periods. Customer discounts further reduced net revenue and profitability.
+- Monthly Cost of Goods Sold accounted for **over 90% of gross sales**, putting pressure on profit margins, particularly during slower sales periods. Customer discounts further reduced net revenue and profitability.
 
 ### Store Performance
 
@@ -122,7 +122,7 @@ The analysis followed these main steps:
 - Prioritise inventory and marketing for the top 13 profit-driving brands, which generate 80% of total gross profit.
 - Maintain sufficient stock of high-end Asus models and entry- to mid-range Lenovo, Dell, Acer and HP laptops.
 - Set minimum selling prices for phones and Core i3/Core i5 laptops to prevent below-cost sales.
-- Clear slow-moving items such as optical drives.
+- Monitor slow-moving products and trigger timely marketing promotions to clear stock before remaining warranty coverage becomes too limited, reducing the risk of selling products below cost. 
 
 ## Skills Demonstrated
 
